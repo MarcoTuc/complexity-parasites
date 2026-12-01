@@ -1,0 +1,13 @@
+# environment (recreate with `uv sync`)
+.venv/
+__pycache__/
+*.pyc
+
+# notebook runs away from the paper values
+notebook_out/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
